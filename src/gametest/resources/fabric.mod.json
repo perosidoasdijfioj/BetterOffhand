@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "betteroffhand-test",
+	"version": "1.0.0",
+	"name": "Better Offhand Client Game Test",
+	"environment": "client",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"com.jacob.betteroffhand.gametest.BetterOffhandClientGameTest"
+		]
+	},
+	"depends": {
+		"betteroffhand": "*"
+	}
+}

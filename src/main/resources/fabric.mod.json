@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "betteroffhand",
+	"version": "${version}",
+	"name": "Better Offhand",
+	"description": "Client-side hotkeys that let you use the offhand item for left- and right-click actions without visibly swapping hands.",
+	"authors": [
+		"jacob"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.jacob.betteroffhand.client.BetterOffhandClient"
+		],
+		"modmenu": [
+			"com.jacob.betteroffhand.client.BetterOffhandModMenu"
+		]
+	},
+	"mixins": [
+		{
+			"config": "betteroffhand.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"modmenu": "*"
+	}
+}

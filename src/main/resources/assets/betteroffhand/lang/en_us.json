@@ -1,0 +1,16 @@
+{
+	"key.betteroffhand.use": "Offhand Right Click",
+	"key.betteroffhand.attack": "Offhand Left Click",
+	"betteroffhand.config.title": "Better Offhand",
+	"betteroffhand.option.use": "Offhand Right Click (Use / Place)",
+	"betteroffhand.option.attack": "Offhand Left Click (Attack / Mine)",
+	"betteroffhand.option.fastUse": "Fast Use",
+	"betteroffhand.option.disableOffhandFallback": "RMB with empty main hand doesn't affect offhand",
+	"betteroffhand.value.on": "ON",
+	"betteroffhand.value.off": "OFF",
+	"betteroffhand.unbound": "Unbound",
+	"betteroffhand.config.listening": "> ... <",
+	"betteroffhand.config.hint": "Click a binding, then press a key or mouse button. Escape cancels.",
+	"betteroffhand.config.reset": "Reset to Defaults",
+	"betteroffhand.config.done": "Done"
+}
