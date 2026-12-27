@@ -1,4 +1,6 @@
 # Better Offhand
+![Demo](demo.gif)
+
 NOTE: this whole repo save for this single line was vibe-coded in an hour with Deepseek v4.1 Flash. The mod might have bugs.  
 
 Client-side Fabric mod for Minecraft 26.3 that makes the offhand item usable without visibly swapping hands.
