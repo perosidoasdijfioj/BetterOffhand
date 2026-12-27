@@ -10,7 +10,7 @@ Settings are configured in the Mod Menu config screen (Mods -> Better Offhand ->
 
 - **Offhand Right Click** and **Offhand Left Click** keybinds, laid out with the description on the left and a key-only button on the right.
 - **Fast Use** (default off): removes the vanilla 4-tick right-click repeat delay for fastest placement. Click order is still preserved per action, so offhand/mainhand can alternate on consecutive or same-tick inputs.
-- **LMB with empty main hand doesn't affect offhand** (default off): normal LMB with an empty main hand will not fall through to the offhand item. Offhand hotkeys still work with an empty main hand.
+- **RMB with empty main hand doesn't affect offhand** (default off): normal RMB with an empty main hand will not fall through to the offhand item. Offhand hotkeys still work with an empty main hand.
 
 Configuration is stored in `config/betteroffhand.json`.
 
